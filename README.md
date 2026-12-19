@@ -87,6 +87,16 @@ Numbers from the GitHub API on Dec 19, 2026 (default branch). The team works wit
 - *Billing-cycle epic: one prototype for the whole epic, then one slice per task, each with its Figma screens*
 - *Handoff script builds the package on macOS/Linux and finds the frozen deploy automatically*
 
+## Prototypes built with this workflow
+
+Working prototypes of Vonex.AI tasks, built in Claude Code on the coded design system (the same screens shown in my [portfolio](https://paulo.lebtag.com)).
+
+| | |
+|---|---|
+| ![Journey monitoring prototype](images/prototype-2.png) | ![Prototype](images/prototype-3.png) |
+| ![Prototype](images/prototype-4.png) | ![Prototype](images/prototype-5.png) |
+| ![Prototype](images/prototype-6.png) | ![Prototype](images/prototype-7.png) |
+
 ## Stack
 
 - **Prototypes:** React 19, TypeScript (strict), Vite 7, plain CSS with design tokens, monorepo with a shared package, Git/GitHub
