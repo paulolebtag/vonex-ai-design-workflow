@@ -95,10 +95,6 @@ Numbers from the GitHub API on Dec 19, 2026 (default branch). The team works wit
 - **Figma:** Figma Scripter scripts generated from the Angular code, Figma variables, Notes for handoff
 - **Product:** acceptance criteria, API contracts, BDD/Gherkin scenarios for some modules
 
-## Screenshots
-
-Screenshots from the private repositories are being added.
-
 ---
 
 Code is private and owned by Vonex Telecom; this repository documents my contribution. — Paulo Lebtag · [paulo.lebtag.com](https://paulo.lebtag.com) · [linkedin.com/in/paulolebtag](https://linkedin.com/in/paulolebtag)
